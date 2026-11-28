@@ -1,0 +1,135 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sorry Bangaramm ❤️</title>
+
+<style>
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #ffb6c1, #ff69b4);
+    font-family: Arial, sans-serif;
+    overflow: hidden;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    width: 300px;
+    text-align: center;
+    border-radius: 25px;
+    box-shadow: 0 10px 30px #0003;
+    z-index: 2;
+}
+
+h1 { color: #2F4F4F; }
+
+p {
+    color: #FF1493;
+    line-height: 1.8;
+    font-size: 16px;
+}
+
+.heart {
+    font-size: 55px;
+    animation: beat 1s infinite;
+	
+}
+
+button {
+    background: #87CEEB;
+    color: ocean blue;
+    border: black;
+    padding: 12px 25px;
+    border-radius: 25px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#message {
+    display: none;
+    color: #FF7F50;
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+@keyframes beat {
+    50% { transform: scale(1.3); }
+}
+
+.floating {
+    position: absolute;
+    bottom: -30px;
+    animation: float 6s linear infinite;
+    font-size: 25px;
+}
+
+@keyframes float {
+    to {
+        transform: translateY(-110vh);
+        opacity: 0;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+    <div class="heart">❤️</div>
+
+    <h1>Sorry Bangaramm 🥺</h1>
+
+    <p>
+        Ninnu inkosari ala tittanu.<br>
+        Teliso teliyako tappu chesunte
+        nannu kshaminchava?<br><br>
+
+        Nuvvu naaku chaala special.<br>
+        Mana friendship naaku chaala important.<br><br>
+        Manam yeppudu ilage kalisi undali....
+
+        Nee kopam taggatanike idi create chesa,
+        inkoti nenu ninuu
+        chaala miss avuthunna.<br><br>
+
+        Oka chinna smile ivvachhu kadhaa Bangaramm? 🥹
+    </p>
+
+    <button onclick="forgive()">Kshaminchava? ❤️</button>
+
+    <div id="message">
+        Yayy! 🥹❤️<br>
+        Thank you Bangaramm!<br>
+        pove bakkadana 😂! 🫂
+    </div>
+
+</div>
+
+<script>
+function forgive() {
+    document.getElementById("message").style.display = "block";
+}
+
+setInterval(() => {
+    let heart = document.createElement("div");
+    heart.className = "floating";
+    heart.innerHTML = "💗";
+    
+    
+    heart.style.left = Math.random() * 100 + "vw";
+    document.body.appendChild(heart);
+
+    setTimeout(() => heart.remove(), 6000);
+}, 400);
+</script>
+
+</body>
+</html>
